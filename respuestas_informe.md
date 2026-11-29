@@ -78,10 +78,10 @@ Para la gerencia: el censo no muestra que por el sur pasen más ballenas por hor
 
 ## P9
 
-Contienen el valor verdadero el intervalo del coeficiente de hidrófono (0,66 a 1,39; verdad 1,00), los del efecto promedio de P3 (por ejemplo, 5,6 a 12,9 puntos en temporada plena; verdad 8,98) y el de sur en la binomial negativa (−0,09 a 0,36; verdad 0). El del Poisson (0,08 a 0,27) no lo contiene.
+Contienen el valor verdadero el intervalo del coeficiente de hidrófono (0,66 a 1,39; verdad 1,00), los del efecto promedio de P3 (por ejemplo, 5,6 a 12,9 puntos en temporada plena; verdad 8,98) y el de sur en la binomial negativa (−0,09 a 0,36; verdad 0). El del Poisson (0,08 a 0,27) no.
 
-En 1000 réplicas, el intervalo de la logística contiene la verdad el 94,1 % de las veces (error de Monte Carlo 0,75 puntos), el de la binomial negativa el 95,1 % (0,68) y el del Poisson solo el 55,2 % (1,57).
+En 1000 réplicas, el intervalo contiene la verdad el 94,1 % de las veces en la logística (error de Monte Carlo 0,75 puntos), el 95,1 % en la binomial negativa (0,68) y solo el 55,2 % en el Poisson (1,57).
 
-La logística y la binomial negativa quedan dentro de dos errores de Monte Carlo del 95 %. El Poisson supone varianza igual a la media, pero cada fila del censo tiene un multiplicador no registrado que la infla (dispersión mediana de 5,5). Sus errores estándar quedan demasiado pequeños y su intervalo falla casi la mitad de las veces. La binomial negativa modela ese exceso con α.
+Las dos primeras quedan dentro de dos errores de Monte Carlo del 95 %. El Poisson supone varianza igual a la media, pero un multiplicador no registrado de cada fila la infla (dispersión mediana de 5,5): sus errores estándar quedan pequeños y su intervalo falla casi la mitad de las veces. La binomial negativa recoge ese exceso con α.
 
 *Figura sugerida: «Cobertura de los intervalos» (cuaderno, P9).*
