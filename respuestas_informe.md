@@ -47,3 +47,31 @@ Recomiendo zarpar solo cuando la probabilidad pronosticada sea al menos 0,70, el
 Zarpar conviene cuando el costo esperado de la devolución no supera el de reprogramar: 900(1 − p) ≤ 300p, es decir p ≥ 900/(900 + 300) = 0,75. El 0,70 del registro casi empata con 0,75 (105,3 millones). Como la devolución cuesta el triple, la regla exige una probabilidad alta para zarpar. Si la devolución costara 300 mil, el corte bajaría a 0,5.
 
 *Figura sugerida: «Costo de la regla de salida según el corte» (cuaderno, P6).*
+
+## P7
+
+Por jornada se cuentan más ballenas en el norte (10,67 frente a 6,71), pero por hora el sur cuenta más (1,95 frente a 1,63), porque el norte se atiende casi el doble de horas (6,5 frente a 3,4 por jornada).
+
+Con la misma temporada y el mismo oleaje, el Poisson con exposición estima que en el sur pasan 1,19 veces las ballenas por hora del norte (IC 95 %: 1,08 a 1,31).
+
+Sin exposición, el coeficiente de sur cambia de signo (−0,464; razón 0,63, de 0,57 a 0,69): compara ballenas por jornada y mezcla el lugar con las horas de observación, que en el sur son la mitad. La decisión 3 pregunta por ballenas por hora, así que la responde el modelo con exposición.
+
+| Poisson | coef. sur | EE | razón sur/norte (IC 95 %) |
+|---|---|---|---|
+| con exposición | 0,174 | 0,049 | 1,19 (1,08 a 1,31) |
+| sin exposición | −0,464 | 0,049 | 0,63 (0,57 a 0,69) |
+
+## P8
+
+El supuesto de varianza del Poisson no se cumple: la dispersión de Pearson es 5,93, cuando debería ser cercana a 1, y hay 11 filas con cero ballenas donde el Poisson espera 0,6 (la binomial negativa espera 9,8, con α = 0,51).
+
+La estimación de sur cambia poco, pero el error estándar se multiplica por 2,3 y el valor p pasa de 0,0004 a 0,23. El Poisson subestimaba la incertidumbre.
+
+La gerencia no construye el embarcadero del sur: con la binomial negativa, la razón de tasas sur/norte es 1,15 (IC 95 %: 0,92 a 1,43) y el límite inferior queda bajo 1. El Poisson habría llevado a construirlo (1,08 a 1,31).
+
+Para la gerencia: el censo no muestra que por el sur pasen más ballenas por hora que por el norte; la diferencia puede ir desde 8 % menos hasta 43 % más.
+
+| | coef. sur | EE | p | razón sur/norte (IC 95 %) |
+|---|---|---|---|---|
+| Poisson | 0,174 | 0,049 | 0,0004 | 1,19 (1,08 a 1,31) |
+| Binomial negativa | 0,137 | 0,114 | 0,23 | 1,15 (0,92 a 1,43) |
