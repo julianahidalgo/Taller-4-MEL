@@ -39,3 +39,11 @@ Los pronósticos siguen el orden de las frecuencias, pero sobrestiman un poco: 7
 Con el corte 0,5 se acierta el 79,3 % de las salidas, frente al 75,1 % de pronosticar siempre avistamiento: solo 4,2 puntos más. Ese corte zarpa en 81 de las 112 salidas sin avistamiento. Los aciertos pesan igual dos errores que en la decisión 2 cuestan distinto (900 mil y 300 mil), así que no miden la utilidad del modelo: el corte se escoge con los costos.
 
 Área bajo la curva ROC, 0,79: en el 79 % de los pares de una salida con avistamiento y otra sin él, el modelo da más probabilidad a la primera.
+
+## P6
+
+Recomiendo zarpar solo cuando la probabilidad pronosticada sea al menos 0,70, el corte de menor costo en el registro (105,0 millones en 900 salidas). En la temporada reciente esa regla zarpa en 335 salidas y reprograma 115: 46 zarpan sin avistar y 49 reprogramadas habrían avistado. Cuesta 56,1 millones, frente a 100,8 de salir siempre y 76,5 del corte 0,5. Ahorra 44,7 millones por temporada frente a salir siempre (IC 95 % por remuestreo: 30,6 a 60,3 millones).
+
+Zarpar conviene cuando el costo esperado de la devolución no supera el de reprogramar: 900(1 − p) ≤ 300p, es decir p ≥ 900/(900 + 300) = 0,75. El 0,70 del registro casi empata con 0,75 (105,3 millones). Como la devolución cuesta el triple, la regla exige una probabilidad alta para zarpar. Si la devolución costara 300 mil, el corte bajaría a 0,5.
+
+*Figura sugerida: «Costo de la regla de salida según el corte» (cuaderno, P6).*
