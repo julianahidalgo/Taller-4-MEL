@@ -15,3 +15,11 @@ A igualdad de las demás condiciones, el hidrófono multiplica los momios de avi
 «2,77 veces más probable» no describe ninguna de las dos salidas. En la A el hidrófono sube la probabilidad de 93,6 % a 97,6 %: 4,0 puntos (2,0 a 6,0), un cociente de 1,04. En la B la sube de 29,3 % a 53,4 %: 24,2 puntos (15,7 a 32,6), un cociente de 1,83. La razón de momios es 2,77 en ambas; el cambio en probabilidad depende de la salida.
 
 Frase propuesta: «En días difíciles el hidrófono sube la probabilidad de ver ballenas de 29 % a 53 %; en días buenos, de 94 % a 98 %».
+
+## P3
+
+La gerencia alquila el hidrófono solo en las semanas 1 a 4 y 13 a 16. Allí el efecto promedio es de 19,4 puntos porcentuales (IC 95 %: 12,8 a 26,1), y el límite inferior supera 10. En las semanas 5 a 12 es de 9,2 puntos (5,6 a 12,9): ni la estimación llega a 10, porque sin hidrófono ya se avista la mayoría de las salidas. El remuestreo de 1000 réplicas da intervalos casi iguales (12,6 a 26,1 y 5,6 a 13,1).
+
+Con el efecto promedio de todas las salidas, 14,3 puntos (9,3 a 19,2), el límite inferior queda bajo 10 y la gerencia no alquilaría en ninguna semana: perdería las ocho semanas en que el hidrófono sí se paga. Ese promedio mezcla un efecto que fuera de la temporada plena es el doble que dentro de ella.
+
+*Figura sugerida: «Efecto promedio del hidrófono» (cuaderno, P3).*
