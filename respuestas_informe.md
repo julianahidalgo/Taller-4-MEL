@@ -85,3 +85,7 @@ En 1000 réplicas, el intervalo contiene la verdad el 94,1 % de las veces en la 
 Las dos primeras quedan dentro de dos errores de Monte Carlo del 95 %. El Poisson supone varianza igual a la media, pero un multiplicador no registrado de cada fila la infla (dispersión mediana de 5,5): su intervalo, demasiado estrecho, falla casi la mitad de las veces. La binomial negativa recoge ese exceso con α.
 
 *Figura sugerida: «Cobertura de los intervalos» (cuaderno, P9).*
+
+## Para la gerencia
+
+Alquilar el hidrófono solo en las semanas 1 a 4 y 13 a 16: allí sube la probabilidad de ver ballenas unos 19 puntos porcentuales (entre 13 y 26); en las semanas 5 a 12, solo unos 9 (entre 6 y 13), menos de los 10 que lo hacen rentable. Zarpar solo cuando la probabilidad pronosticada de ver ballenas sea de al menos 70 %: en la última temporada habría ahorrado 44,7 millones de pesos frente a salir siempre (entre 30,6 y 60,3 millones). No construir el embarcadero del sur: se contaron 1,95 ballenas por hora y en el norte 1,63, pero el censo no asegura que el sur sea mejor (podría tener entre 8 % menos y 43 % más).
