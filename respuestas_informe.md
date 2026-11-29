@@ -31,3 +31,11 @@ La prueba contrasta si la razón de momios del hidrófono es igual en temporada 
 No contradice la P3. Con igual razón de momios, el aumento en puntos depende de la probabilidad sin hidrófono: cerca del 100 % queda poco margen. Por eso el modelo sin producto ya da 9,2 puntos en temporada plena y 19,4 en el resto, y el modelo con producto, 10,0 y 18,7.
 
 Decido con el modelo de P2: la prueba no justifica el parámetro adicional, el AIC sube de 791,4 a 793,3 y el modelo más simple pronostica con menos varianza.
+
+## P5
+
+Los pronósticos siguen el orden de las frecuencias, pero sobrestiman un poco: 78,7 % pronosticado en promedio frente a 75,1 % observado. La mayor brecha está en el quintil más bajo, 49,2 % frente a 40,0 % (error estándar de 5,2 puntos); en los demás no pasa de 4,5 puntos.
+
+Con el corte 0,5 se acierta el 79,3 % de las salidas, frente al 75,1 % de pronosticar siempre avistamiento: solo 4,2 puntos más. Ese corte zarpa en 407 de 450 salidas y deja pasar 81 de las 112 sin avistamiento. Los aciertos pesan igual dos errores que en la decisión 2 cuestan distinto (900 mil y 300 mil), así que no miden la utilidad del modelo: el corte se escoge con los costos.
+
+Área bajo la curva ROC, 0,79: en el 79 % de los pares de una salida con avistamiento y otra sin él, el modelo da más probabilidad a la primera.
