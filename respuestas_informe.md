@@ -60,3 +60,18 @@ Sin exposición, el coeficiente de sur cambia de signo (−0,464; razón 0,63, d
 |---|---|---|---|
 | con exposición | 0,174 | 0,049 | 1,19 (1,08 a 1,31) |
 | sin exposición | −0,464 | 0,049 | 0,63 (0,57 a 0,69) |
+
+## P8
+
+El supuesto de varianza del Poisson no se cumple: la dispersión de Pearson es 5,93, cuando debería ser cercana a 1, y hay 11 filas con cero ballenas donde el Poisson espera 0,6 (la binomial negativa espera 9,8, con α = 0,51).
+
+La estimación de sur cambia poco, pero el error estándar se multiplica por 2,3 y el valor p pasa de 0,0004 a 0,23. El Poisson subestimaba la incertidumbre.
+
+La gerencia no construye el embarcadero del sur: con la binomial negativa, la razón de tasas sur/norte es 1,15 (IC 95 %: 0,92 a 1,43) y el límite inferior queda bajo 1. El Poisson habría llevado a construirlo (1,08 a 1,31).
+
+Para la gerencia: el censo no muestra que por el sur pasen más ballenas por hora que por el norte; la diferencia puede ir desde 8 % menos hasta 43 % más.
+
+| | coef. sur | EE | p | razón sur/norte (IC 95 %) |
+|---|---|---|---|---|
+| Poisson | 0,174 | 0,049 | 0,0004 | 1,19 (1,08 a 1,31) |
+| Binomial negativa | 0,137 | 0,114 | 0,23 | 1,15 (0,92 a 1,43) |
