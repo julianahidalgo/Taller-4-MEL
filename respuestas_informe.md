@@ -23,3 +23,11 @@ La gerencia alquila el hidrófono solo en las semanas 1 a 4 y 13 a 16. Allí el 
 Con el efecto promedio de todas las salidas, 14,3 puntos (9,3 a 19,2), el límite inferior queda bajo 10 y la gerencia no alquilaría en ninguna semana: perdería las ocho semanas en que el hidrófono sí se paga. Ese promedio mezcla un efecto que fuera de la temporada plena es el doble que dentro de ella.
 
 *Figura sugerida: «Efecto promedio del hidrófono» (cuaderno, P3).*
+
+## P4
+
+La prueba contrasta si la razón de momios del hidrófono es igual en la temporada plena y en el resto. No se rechaza: G = 0,11, 1 grado de libertad, p = 0,74. El modelo con el producto da 3,04 (IC 95 %: 1,59 a 5,79) en temporada plena y 2,66 (1,71 a 4,13) en el resto; los intervalos se solapan y son anchos, así que no se muestra diferencia, sin probar que no exista.
+
+No contradice la P3. Con la misma razón de momios, el aumento en puntos depende de la probabilidad sin hidrófono: cerca del 100 % queda poco margen. Por eso el modelo sin producto ya da 9,2 puntos en temporada plena y 19,4 en el resto, y el modelo con producto da casi lo mismo (10,0 y 18,7).
+
+Decido con el modelo de P2: la prueba no justifica el parámetro adicional, el AIC sube de 791,4 a 793,3 y el modelo más simple pronostica con menos varianza.
